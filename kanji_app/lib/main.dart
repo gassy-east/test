@@ -170,7 +170,7 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('幹事マネージャー')),
+      appBar: AppBar(title: const Text('幹事お助けアプリ')),
       body: _loading
           ? const Center(child: CircularProgressIndicator())
           : _events.isEmpty
